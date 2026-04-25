@@ -30,6 +30,11 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github",
       "computedHash": "bca70ed33503e4227dd172d92685bf1cbc485ce3be8b5f5a0bfc72ee4bd400f1"
+    },
+    "ui-ux-pro-max": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "computedHash": "89b8347a45b99f2043c2ca8c125361ee85246a4d1ee26a153f6efb664c402bff"
     }
   }
 }
